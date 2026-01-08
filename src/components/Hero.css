@@ -1,0 +1,102 @@
+.hero {
+  position: relative;
+  min-height: 90vh;
+  background-image: url("/hero-moving.jpg"); /* FROM PUBLIC */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 8%;
+  color: #fff;
+}
+
+/* Dark overlay for readability */
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.199);
+  z-index: 1;
+}
+
+/* LEFT CONTENT */
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 600px;
+}
+
+.hero-content h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* BUTTONS */
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.btn {
+  padding: 14px 28px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.btn-primary {
+  background: #facc15;
+  color: #000;
+}
+
+.btn-primary:hover {
+  background: #eab308;
+}
+
+.btn-outline {
+  border: 2px solid #fff;
+  color: #fff;
+}
+
+.btn-outline:hover {
+  background: #fff;
+  color: #000;
+}
+
+/* RIGHT FORM */
+.hero-form {
+  position: relative;
+  z-index: 2;
+  padding: 25px;
+  border-radius: 10px;
+  width: 360px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.13);
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 900px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 6%;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-form {
+    margin-top: 30px;
+    width: 100%;
+  }
+}

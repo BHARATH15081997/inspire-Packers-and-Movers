@@ -1,0 +1,83 @@
+.about {
+  padding: 80px 20px;
+  background: #f9f7fa;
+}
+
+.about-wrapper {
+  max-width: 1100px;
+  margin: auto;
+  background: #adc6f5;
+  padding: 60px 50px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.about-wrapper h2 {
+  font-size: 34px;
+  margin-bottom: 20px;
+  color: #1e3a8a;
+}
+
+.about-wrapper p {
+  font-size: 17px;
+  color: #333;
+  line-height: 1.7;
+  margin-bottom: 15px;
+}
+
+/* COUNTERS */
+.about-counters {
+  display: flex;
+  justify-content: center;
+  gap: 80px;
+  margin-top: 40px;
+}
+
+.about-counters div {
+  animation: float 1000s ease-in-out infinite;
+}
+
+.counter {
+  font-size: 40px;
+  font-weight: 700;
+  color: #2563eb;
+}
+
+.about-counters p {
+  margin-top: 6px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .about-counters {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .about-wrapper {
+    padding: 40px 25px;
+  }
+}
+.about h2 {     
+ text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #1e293b;
+}

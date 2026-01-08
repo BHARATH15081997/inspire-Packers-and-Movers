@@ -1,0 +1,89 @@
+.why {
+  padding: 80px 8%;
+  background: #f69058;
+  text-align: center;
+}
+
+.why h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+/* GRID */
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+/* CARD */
+.why-card {
+  background: #f8fafc;
+  padding: 35px 25px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.1);
+  transition: 0.3s ease;
+}
+
+.why-card:hover {
+  transform: translateY(-10px);
+}
+
+/* ICON */
+.icon {
+  font-size: 40px;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+/* TEXT */
+.why-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.why-card p {
+  font-size: 15px;
+  line-height: 1.6;
+  color: #444;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .why-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .why-grid {
+    grid-template-columns: 1fr;
+  }
+}
+/* =========================
+   ICON ANIMATIONS
+========================= */
+
+/* Floating animation */
+@keyframes floatIcon {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+.icon.animate {
+  animation: floatIcon 3s ease-in-out infinite;
+}
+
+/* Hover pulse */
+.why-card:hover .icon {
+  transform: scale(1.2);
+  transition: transform 0.3s ease;
+}
