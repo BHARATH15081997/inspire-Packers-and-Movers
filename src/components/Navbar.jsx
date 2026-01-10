@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { FaBars, FaTimes } from "react-icons/fa"; 
+import { FaBars, FaTimes, FaHome, FaServicestack, FaInfoCircle, FaPhoneAlt } from "react-icons/fa";
 import "./Navbar.css";
 
 function Navbar() {
@@ -9,30 +9,61 @@ function Navbar() {
     setIsOpen(!isOpen);
   };
 
+  // Fixed Smooth Scroll Function (Using the working Footer logic)
+  const handleScroll = (e, id) => {
+    e.preventDefault();
+    const element = document.getElementById(id);
+    
+    if (element) {
+      // This method works best with your current CSS configuration
+      element.scrollIntoView({ behavior: "smooth", block: "start", inline: "nearest" });
+    } else {
+      console.error(`Element with id "${id}" not found.`);
+    }
+    setIsOpen(false); 
+    setTimeout(() => {
+      const element = document.getElementById(id);
+      if (element) {
+        element.scrollIntoView({ behavior: "smooth", block: "start", inline: "nearest" });
+      }
+    }, 10);
+  };
+
   return (
     <>
       <nav className="navbar">
-        {/* LOGO SECTION */}
-       <div className="logo" onClick={() => window.location.href = "#home"}>
+        <div className="logo" onClick={(e) => handleScroll(e, "home")}>
           <img src="/logo.png" alt="Logo" className="navbar-logo-img" />
-          <span>Inspire Packers & Movers</span>
+          <span>INSPIRE</span>
         </div>
 
-        {/* HAMBURGER ICON */}
         <div className="menu-icon" onClick={toggleMenu}>
           {isOpen ? <FaTimes /> : <FaBars />}
         </div>
 
-        {/* NAV LINKS */}
         <ul className={isOpen ? "nav-links active" : "nav-links"}>
-          <li><a href="#home" onClick={toggleMenu}>Home</a></li>
-          <li><a href="#services" onClick={toggleMenu}>Services</a></li>
-          <li><a href="#about" onClick={toggleMenu}>About</a></li>
-          <li><a href="#contact" onClick={toggleMenu}>Contact</a></li>
+          <li>
+            <a href="#home" onClick={(e) => handleScroll(e, "home")}>
+              <FaHome className="nav-icon" /> Home
+            </a>
+          </li>
+          <li>
+            <a href="#services" onClick={(e) => handleScroll(e, "services")}>
+              <FaServicestack className="nav-icon" /> Services
+            </a>
+          </li>
+          <li>
+            <a href="#about" onClick={(e) => handleScroll(e, "about")}>
+              <FaInfoCircle className="nav-icon" /> About
+            </a>
+          </li>
+          <li>
+            <a href="#contact" onClick={(e) => handleScroll(e, "contact")}>
+              <FaPhoneAlt className="nav-icon" /> Contact
+            </a>
+          </li>
         </ul>
       </nav>
-
-      {/* DARK OVERLAY */}
       {isOpen && <div className="nav-overlay" onClick={toggleMenu}></div>}
     </>
   );

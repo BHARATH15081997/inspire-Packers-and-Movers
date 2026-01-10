@@ -9,7 +9,7 @@ function Hero() {
 
       {/* Left content */}
       <div className="hero-content">
-        <h1>Inspire Packers & Movers</h1>
+        <h1>Inspire Packers & <br /> Movers</h1>
         <p>
           Safe, Reliable & Affordable Home and Office Relocation Across India
         </p>

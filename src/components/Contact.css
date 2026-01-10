@@ -1,26 +1,28 @@
 /* CONTACT SECTION CONTAINER */
 .contact-section {
-  padding: 80px 5%;
-    background: #faf8f6;
+  padding: 20px 5%;
+  background: #faf8f6;
   display: flex;
   justify-content: center;
   align-items: center;
 }
-.contact h2 {
+.contact{
+  background: #faf8f6;
+}
+contact h2 {
   text-align: center;
   font-size: 32px;
-  margin-bottom: 40px;
+  margin-bottom: 30px;
   color: #1e293b;
-    background: #faf8f6; 
 }
 
 .contact-container {
   display: flex;
   max-width: 1100px;
   width: 100%;
-  background: #fff;
   border-radius: 20px;
   overflow: hidden;
+  margin-top: -20px;
   box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
 }
 
@@ -31,7 +33,7 @@
       135deg,
       /* rgba(43, 76, 196, 0.95),
       rgba(28, 55, 150, 0.9) */
-         rgba(108, 125, 188, 0.95),
+        rgba(108, 125, 188, 0.95),
       rgba(125, 144, 212, 0.744)
     ),
     url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2070&auto=format&fit=crop");
@@ -59,7 +61,7 @@
 .info-item {
   display: flex;
   align-items: center;
-  gap: 20px;
+  gap: 15px;
   margin-bottom: 30px;
 }
 
@@ -76,15 +78,11 @@
   backdrop-filter: blur(5px);
 }
 
-.info-item h4 {
-  font-size: 1.2rem;
-  margin-bottom: 2px;
-}
-
 .info-item p {
   margin: 0;
   font-size: 0.95rem;
   opacity: 0.85;
+  color: #fff;
 }
 
 /* RIGHT SIDE - FORM */
@@ -179,4 +177,4 @@
   .contact-section {
     padding: 40px 15px;
   }
-}     
+}

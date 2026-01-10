@@ -10,6 +10,10 @@
   justify-content: space-between;
   padding: 80px 8%;
   color: #fff;
+  padding-top: 100px; 
+  text-align: center;
+  z-index: 1; /* Keep this low */
+  overflow: hidden;
 }
 
 /* Dark overlay for readability */
@@ -30,7 +34,8 @@
 .hero-content h1 {
   font-size: 48px;
   font-weight: 700;
-  margin-bottom: 15px;
+  margin-bottom: 20px;
+  margin-top: 50px;
 }
 
 .hero-content p {
@@ -90,6 +95,13 @@
     text-align: center;
     padding: 60px 6%;
   }
+  @media (max-width: 768px) {
+  .hero-buttons {
+    font-size: 28px; /* Make text smaller on mobile so it fits */
+    line-height: 1.2;
+    margin-top: 20px;
+  }
+}
 
   .hero-buttons {
     justify-content: center;

@@ -4,7 +4,9 @@
   padding: 0;
   text-align: center;
 }
-
+[id] {
+  scroll-margin-top: 85px;
+}
 .logo {
   height: 6em;
   padding: 1.5em;
@@ -40,13 +42,12 @@
 .read-the-docs {
   color: #888;
 }
-/* Floating Button Container */
 .whatsapp-float {
   position: fixed;
-  width: 60px;
-  height: 60px;
-  bottom: 40px;
-  right: 40px;
+  width: 50px;
+  height: 50px;
+  bottom: 20px;
+  right: 10px;
   background-color: #25d366;
   color: #fff;
   border-radius: 50px;
@@ -59,17 +60,15 @@
   justify-content: center;
   text-decoration: none;
   transition: transform 0.3s ease;
-  animation: pulse 2s infinite; /* Adds a calling attention effect */
+  animation: pulse 2s infinite;
 }
 
-/* Hover Effect */
 .whatsapp-float:hover {
   transform: scale(1.1);
   background-color: #128c7e;
   color: white;
 }
 
-/* Tooltip (Optional) */
 .tooltip-text {
   visibility: hidden;
   width: 100px;
@@ -90,7 +89,6 @@
   opacity: 1;
 }
 
-/* Pulsing Animation */
 @keyframes pulse {
   0% {
     box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7);

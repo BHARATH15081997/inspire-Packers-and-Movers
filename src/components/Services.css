@@ -1,5 +1,5 @@
 .services {
-  padding: 70px 6%;
+  padding: 20px 6%;
   background: #faf8f6;
 }
 
@@ -14,6 +14,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
   gap: 25px;
+  transform: translateY(-20px);
 }
 
 .service-card {

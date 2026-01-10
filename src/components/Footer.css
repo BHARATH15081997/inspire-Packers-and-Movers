@@ -19,9 +19,12 @@
 }
 
 .footer-box h4 {
+  display: inline-block;
+  border-bottom: 2px solid #facc15;
+  padding-bottom: 5px;
   font-size: 18px;
-  margin-bottom: 12px;
-  position: relative;
+  margin-bottom: 15px;
+  position: right;
 }
 
 .footer-box h4::after {
@@ -29,7 +32,7 @@
   width: 40px;
   height: 3px;
   background: #facc15;
-  position: absolute;
+  position: right;
   left: 0;
   bottom: -6px;
 }
@@ -84,6 +87,14 @@
   gap: 12px;
   margin-top: 12px;
 }
+.follow {
+  border-bottom: 2px solid #facc15;
+  padding-bottom: 5px;
+  font-size: 18px;
+  margin-bottom: 15px;
+  position: relative;
+  transform: translateX(-5px);
+}
 
 .social-icons a {
   width: 42px;
@@ -95,25 +106,42 @@
   font-size: 20px;
   color: #fff;
   transition: all 0.35s ease;
-  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
 }
 
-/* Individual brand colors */
-.social-icons .youtube { background: #ff0000; }
-.social-icons .instagram { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
-.social-icons .whatsapp { background: #25D366; }
-.social-icons .linkedin { background: #0077b5; }
-.social-icons .twitter { background: #1da1f2; }
-.social-icons .blogger { background: #f57d00; }
+.social-icons .youtube {
+  background: #ff0000;
+}
+.social-icons .instagram {
+  background: radial-gradient(
+    circle at 30% 107%,
+    #fdf497 0%,
+    #fd5949 45%,
+    #d6249f 60%,
+    #285aeb 90%
+  );
+}
+.social-icons .whatsapp {
+  background: #25d366;
+}
+.social-icons .linkedin {
+  background: #0077b5;
+}
+.social-icons .twitter {
+  background: #1da1f2;
+}
+.social-icons .blogger {
+  background: #f57d00;
+}
 
-/* Hover animation */
 .social-icons a:hover {
   transform: translateY(-6px) scale(1.08);
-  box-shadow: 0 12px 25px rgba(0,0,0,0.35);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
 }
 .contact-item {
   display: flex;
-  align-items: center;
+  align-items: flex-start;
+  justify-content: flex-start;
   gap: 12px;
   margin-bottom: 12px;
   font-size: 15px;
@@ -121,7 +149,7 @@
 }
 
 .contact-icon {
-  color: #f97316; /* Accent color */
+  color: #f97316;
   font-size: 16px;
   min-width: 18px;
 }
@@ -135,7 +163,6 @@
 .contact-item a:hover {
   color: #f97316;
 }
-/* Style for both Quick Links and Our Services */
 .footer-interactive-list {
   list-style: none;
   padding: 0;
@@ -151,11 +178,10 @@
 }
 
 .footer-interactive-list li:hover {
-  color: #facc15; /* Yellow highlight */
-  transform: translateX(10px); /* Slides slightly to the right */
+  color: #facc15;
+  transform: translateX(10px);
 }
 
-/* Ensure the contact items don't shift like the links */
 .contact-item a {
   text-decoration: none;
   color: #e5e7eb;
@@ -165,35 +191,66 @@
 .contact-item a:hover {
   color: #facc15;
 }
-/* Container for Footer Logo and Title */
 .footer-logo-container {
   display: flex;
-  align-items: center; /* Vertical centering */
-  gap: 15px;           /* Space between logo and text */
+  align-items: center;
+  gap: 15px;
   margin-bottom: 15px;
 }
 
-/* Specific styling for the footer logo image */
 .footer-logo-img {
-  height: 60px;        /* Slightly larger than navbar for visibility */
+  height: 60px;
   width: auto;
   object-fit: contain;
-  filter: drop-shadow(0px 4px 6px rgba(0,0,0,0.3)); /* Makes logo pop */
+  filter: drop-shadow(0px 4px 6px rgba(0, 0, 0, 0.3));
 }
 
-/* Ensure the heading doesn't have extra bottom margin inside the container */
 .footer-logo-container h3 {
   margin-bottom: 0;
   font-size: 22px;
 }
 
-/* Mobile Responsive adjustment */
 @media (max-width: 480px) {
   .footer-logo-container {
-    flex-direction: row; /* Keep them side-by-side even on small screens */
+    flex-direction: row;
     gap: 10px;
   }
   .footer-logo-img {
     height: 45px;
+  }
+}
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 30px;
+  padding: 40px 20px;
+}
+@media (max-width: 768px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: left;
+    padding: 30px 25px;
+  }
+
+  .footer-logo-container {
+    justify-content: flex-start;
+    margin-bottom: 15px;
+  }
+
+  .contact-item {
+    justify-content: left;
+  }
+
+  .social-icons {
+    justify-content: flex-start;
+    margin-top: 10px;
+  }
+  .footer-interactive-list li {
+    padding-left: 0;
+    margin-bottom: 8px;
+  }
+
+  .footer-interactive-list li:hover {
+    transform: none;
   }
 }

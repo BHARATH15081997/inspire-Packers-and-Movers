@@ -49,7 +49,6 @@ export default function Contact() {
               <div className="info-item">
                 <i className="fa-solid fa-location-dot"></i>
                 <div>
-                  <h4>Location</h4>
                   <p>25 paulraj nagar,1st cross street kandanchavadi chennai 600096</p>
                 </div>
               </div>
@@ -57,16 +56,14 @@ export default function Contact() {
               <div className="info-item">
                 <i className="fa-solid fa-phone-volume"></i>
                 <div>
-                  <h4>Call Us</h4>
-                  <a href="tel:+919566222062" style={{color:"#0d19c6ff",textDecoration:"underline"}}><p>+919566222062</p></a>
+                  <a href="tel:+919566222062" style={{color:"#ffffffff",textDecoration:"none"}}><p>+919566222062</p></a>
                 </div>
               </div>
 
               <div className="info-item">
                 <i className="fa-solid fa-envelope-open-text"></i>
                 <div>
-                  <h4>Email</h4>
-                  <a href="mailto:Inspiremovers@gmail.com" style={{ color: "#1804adff", textDecoration: "underline" }}>Inspiremovers@gmail.com</a>
+                  <a href="mailto:inspiremovers@gmail.com" style={{ color: "#ffffffff", textDecoration: "underline" }}>inspiremovers@gmail.com</a>
                 </div>
               </div>
             </div>

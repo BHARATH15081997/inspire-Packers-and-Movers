@@ -1,6 +1,6 @@
 .testimonials {
   padding: 70px 8%;
-  background: #f9fafb;
+  background: #faf8f6;
   text-align: center;
 }
 
@@ -8,6 +8,7 @@
   font-size: 32px;
   margin-bottom: 10px;
   color: #1f2937;
+  margin-top: -45px;
 }
 
 .subtitle {
@@ -19,6 +20,7 @@
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: 25px;
+  margin-top: -20px;
 }
 
 .testimonial-card {

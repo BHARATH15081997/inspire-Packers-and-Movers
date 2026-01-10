@@ -34,17 +34,13 @@ function WhyChoose() {
         <div className="why-card">
           <span className="icon animate">⏱️</span>
           <h3>On-Time Delivery</h3>
-          <p>
-            We respect your time and guarantee on-schedule moving services.
-          </p>
+          <p>We respect your time and guarantee on-schedule moving services.</p>
         </div>
 
         <div className="why-card">
           <span className="icon animate">🌍</span>
           <h3>All Chennai Areas Coverage</h3>
-          <p>
-            Wide service network covering all major cities across India.
-          </p>
+          <p>Wide service network covering all major cities across India.</p>
         </div>
 
         <div className="why-card">
